@@ -36,3 +36,5 @@ bun test
 - PostgreSQL full-text search
 - Soft deletes
 - Audit history and versioning
+
+Submission branch for BurdenOff take-home assignment.
